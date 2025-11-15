@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boats Article</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    body{
+        background-color: rgb(201, 206, 206);
+        margin: 15px;
+        padding: 15px;
+
+    }
+    img{
+        width: 300px;
+        height: 200px;
+    }
+    .card-container{
+        display: grid;
+        grid-template-columns: repeat(5 ,1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 10px;
+    }
+    .card{
+        background-color: rgb(255, 255, 255);
+        border-radius: 10px;
+        padding:10px;
+        display: grid;
+        grid-template-rows: auto 1fr auto auto;
+    }
+    .card-title{
+        margin-top: 3px ;
+        margin-bottom: 0px;
+    }
+    .card-description{
+        margin-top: 2px;
+    }
+    .card.span1{
+        grid-column: 1/3;
+    }
+    .card-image{
+        width: 100%;
+        height: 200px;
+
+    }
+    .card.span2{
+        grid-column: 2/4;
+    }
+    button{
+        background-color: rgb(48, 164, 236);
+        color: white;
+        padding: 3px;
+        border-radius: 5px;
+        border: none;
+    }
+
+</style>
+<body>
+  
+<main class="card-container">
+
+  <div class="card span1">
+    <img src="https://images3.alphacoders.com/131/1319747.jpeg" alt="Card Image" class="card-image">
+      <h2 class="card-title">Card Title</h2>
+      <p class="card-description">This is a short description about the card. It explains what the card is about in a few sentences.</p>
+      <button class="card-button">Action</button>
+  </div>
+
+  
+  <div class="card">
+    <img src="https://m.media-amazon.com/images/S/pv-target-images/c8c19ea481da9d89c30ea7cf066a18da60d4c07b744bc0991e5d085cf642ce6f.jpg" alt="Card Image" class="card-image">
+      <h2 class="card-title">Card Title</h2>
+      <p class="card-description">This is a short description about the card. It explains what the card is about in a few sentences.</p>
+      <button class="card-button">Action</button>
+  </div>
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcH24OI3FTzX3hQEB0QKyOQd-f6CqD0WDhHn12Q7AOvLqDUWfwHdRKK1vR7Y9LU4VMgww&usqp=CAU" alt="Card Image" class="card-image">
+      <h2 class="card-title">Card Title</h2>
+      <p class="card-description">This is a short description about the card. It explains what the card is about in a few sentences.</p>
+      <button class="card-button">Action</button>
+  </div>
+
+  
+  <div class="card">
+    <img src="https://storage.googleapis.com/games-aktsk-jp-2022.appspot.com/1/2025/05/keyvisual_EN_1920x900_k8_20250507.png" alt="Card Image" class="card-image">
+      <h2 class="card-title">Card Title</h2>
+      <p class="card-description">This is a short description about the card. It explains what the card is about in a few sentences.</p>
+      <button class="card-button">Action</button>
+  </div>
+
+  
+  <div class="card">
+    <img src="https://4kwallpapers.com/images/wallpapers/one-piece-season-15-3840x2160-22064.jpg" alt="Card Image" class="card-image">
+      <h2 class="card-title">Card Title</h2>
+      <p class="card-description">This is a short description about the card. It explains what the card is about in a few sentences.</p>
+      <button class="card-button">Action</button>
+  </div>
+
+  <div class="card span2">
+    <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/d96bb958-4e6c-4ce0-9447-fbe226fbbecf/dfa451u-ff5e5f91-661f-4f81-9e87-9f06767c1e16.jpg" alt="Card Image" class="card-image">
+      <h2 class="card-title">Card Title</h2>
+      <p class="card-description">This is a short description about the card. It explains what the card is about in a few sentences.</p>
+      <button class="card-button">Action</button>
+  </div>
+ 
+
+  <div class="card">
+    <img src="https://m.media-amazon.com/images/S/pv-target-images/fdbdfb1043520524ba4a745b50b9fd23cf056e2077891c7b0b8a3e1b3e2ed2c8.jpg" alt="Card Image" class="card-image">
+      <h2 class="card-title">Card Title</h2>
+      <p class="card-description">This is a short description about the card. It explains what the card is about in a few sentences.</p>
+      <button class="card-button">Action</button>
+  </div>
+
+  
+  <div class="card">
+    <img src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=1200,height=675/catalog/crunchyroll/c58fee7b050ef9add21dfd63ba9abed8.png" alt="Card Image" class="card-image">
+      <h2 class="card-title">Card Title</h2>
+      <p class="card-description">This is a short description about the card. It explains what the card is about in a few sentences.</p>
+      <button class="card-button">Action</button>
+  </div>
+
+  
+  
+</main>
+</body>
+</html>

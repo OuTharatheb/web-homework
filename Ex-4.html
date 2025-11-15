@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        display: FLEX;
+        min-height: 100VH;
+        background-color: WHITE;
+    }
+    .leftside{
+        width: 280px;
+        background-color: gray;
+        color: white;
+        padding: 10px 20px;
+        display: flex;
+        height: 100vh;
+        flex-direction: column;
+    }
+    .leftside h3{
+        margin-bottom: 0px;
+    }
+    .leftside li{
+        padding: 15px 20px;
+        margin:  0px;
+        border-radius: 5px;
+    }
+    .profilepath {
+        margin-top: 0px;
+        padding: 20px;
+        background-color: #5c83d8;
+        border-radius: 10px;
+    }
+
+    .profile-info {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .profile-info img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        margin-right: 15px;
+        background-color: #ecf0f1;
+    }
+
+    .profile-text h4 {
+        margin: 0;
+        font-size: 16px;
+    }
+
+    .profile-text p {
+        margin: 2px 0;
+        color: #bdc3c7;
+        font-size: 14px;
+    }
+    .languages-item{
+        margin: 15px 0;
+    }
+    .main{
+        flex:1;
+        padding: 30px;
+    }
+    .welcom-path{
+        color: white;
+        padding:20px;
+        border-radius: 10px;
+        margin-bottom: 30px;
+        background-color: lightblue;
+        
+        
+    }
+    .results-timespend{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin-bottom: 30px;
+        
+    }
+    .result-path{
+        padding: 25px;
+        border-radius: 10px;
+        background-color: lightblue;
+    }
+    .time-spend{
+        padding: 20px;
+        border-radius: 10px;
+        background-color: rgb(157, 140, 225);
+
+    }
+    .Day-grid{
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 10px;
+        text-align: center;
+    }
+    .day-item{
+        padding: 20px 5px;
+        border-radius: 10px;
+    }
+    .Reminder{
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        width: 100%;
+        padding: 0 10px 10px 10px;
+    }
+    .Reminder-path{
+        padding: 25px;
+        border-radius: 10px;
+        background-color: rgb(221, 217, 174);
+    }
+    .Reminder-item li{
+        padding: 10px;
+        margin: 12px 0;
+        border-radius: 10px;
+    }
+    .courses{
+        padding: 10px;
+        border-radius: 10px;
+        background-color: lightblue;
+    }
+    .courses-item{
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 10px;
+    }
+    
+    
+
+   
+
+
+
+</style>
+<body>
+    <div class="leftside">
+        <div class="profilepath">
+            <div class="profile-info">
+                <img src="circle_photo.png" alt="img">
+                <div class="profile-text">
+                    <h4>Holy hope</h4>
+                    <p>Student</p>
+                </div>
+            </div>
+            <div class="languages">
+                <div class="languages-item">
+                    <h4>English</h4>
+                    <p>High Intermediate</p>
+                </div>
+                <div class="languages-item">
+                    <h4>Spanish</h4>
+                    <p>Advance</p>
+                </div>
+            </div>
+        </div>
+        <h3>linglee</h3>
+        <ul>
+            <li>Dashboard</li>
+            <li>Classes</li>
+            <li>Resources</li>
+            <li>Learning plan</li>
+            <li>Chat</li>
+            <li>Setting</li>
+        </ul>
+    </div>
+    <div class="main">
+        <div class="welcom-path">
+            <h2>Welcome back hope</h2>
+            <p>You've learned 80% of your goal this week! Keep it up and improve your results!</p>
+        </div>
+        <div class="results-timespend">
+            <div class="result-path">
+                <h3>Latest result</h3>
+                <div class="result-item">
+                    <ul>
+                        <li>Unit 5-Technology</li>
+                        <li>Unit 6-Ecology</li>
+                        <li>Unit 7-Real estate</li>
+                        <li>Unit 8-Education</li>
+                        <li>unit 9-Job market</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="time-spend">
+                <h3>Time spend on learnding</h3>
+                <div class="Day-grid">
+                    <div class="day-item">Monday</div>
+                    <div class="day-item">Tueday</div>
+                    <div class="day-item">Wednesday</div>
+                    <div class="day-item">Thurday</div>
+                    <div class="day-item">Friday</div>
+                    <div class="day-item">Saturday</div>
+                    <div class="day-item">Sunday</div>
+                </div>
+            </div>
+        </div>
+        <div class="Reminder">
+            <div class="Reminder-path">
+                <h3>Reminders</h3>
+                <div class="Reminder-item">
+                    <ul>
+                        <li>Eng-vocabulary test</li>
+                        <li>Eng-send grammar homework</li>
+                        <li>spansish-send essay</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="courses">
+                <h3>Your course</h3>
+                <div class="course-item">
+                    <ul>
+                        <li>Buckett English Grammar</li>
+                        <li>Business spanish</li>
+                    </ul>
+                </div>
+         </div>
+    </div>
+</div>
+    
+    
+</body>
+</html>
